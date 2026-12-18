@@ -1,0 +1,621 @@
+{
+  "generated": "2026-12-17",
+  "note": "Derived from class_mapping.json without changing labels, canonical names, mapping_status or retrieval_rule. Lookup key is crop+label because 'Healthy' exists for both Wheat and Rice.",
+  "mappings": [
+    {
+      "document_id": "AGN-WHT-001",
+      "crop": "Wheat",
+      "original_model_label": "Healthy",
+      "canonical_name": "Healthy wheat",
+      "category": "healthy_crop",
+      "mapping_status": "VERIFIED",
+      "confidence": "high",
+      "document_path": "01_Wheat/healthy_wheat.md",
+      "retrieval_rule": "no_medicine_recommendation",
+      "source_ids": [
+        "S001"
+      ],
+      "lookup_key": "Wheat|Healthy",
+      "documents": {
+        "en": "01_Wheat/healthy_wheat.md",
+        "ur": "01_Wheat/healthy_wheat_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    },
+    {
+      "document_id": "AGN-WHT-002",
+      "crop": "Wheat",
+      "original_model_label": "septoria",
+      "canonical_name": "Wheat Septoria leaf blotch (exact pathogen not resolved: Zymoseptoria tritici vs Parastagonospora nodorum)",
+      "category": "fungal_disease",
+      "mapping_status": "PROVISIONAL",
+      "confidence": "medium",
+      "document_path": "01_Wheat/septoria.md",
+      "retrieval_rule": "no_chemical_advice_until_review",
+      "source_ids": [],
+      "lookup_key": "Wheat|septoria",
+      "documents": {
+        "en": "01_Wheat/septoria.md",
+        "ur": "01_Wheat/septoria_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    },
+    {
+      "document_id": "AGN-WHT-003",
+      "crop": "Wheat",
+      "original_model_label": "stripe_rust",
+      "canonical_name": "Wheat stripe rust (yellow rust)",
+      "category": "fungal_disease",
+      "mapping_status": "VERIFIED",
+      "confidence": "high",
+      "document_path": "01_Wheat/stripe_rust.md",
+      "retrieval_rule": "chemical_advice_requires_verified_record",
+      "source_ids": [
+        "S001",
+        "S002",
+        "S003",
+        "S004",
+        "S005",
+        "S006",
+        "S014",
+        "S015"
+      ],
+      "lookup_key": "Wheat|stripe_rust",
+      "documents": {
+        "en": "01_Wheat/stripe_rust.md",
+        "ur": "01_Wheat/stripe_rust_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    },
+    {
+      "document_id": "AGN-RIC-004",
+      "crop": "Rice",
+      "original_model_label": "Healthy",
+      "canonical_name": "Healthy rice",
+      "category": "healthy_crop",
+      "mapping_status": "VERIFIED",
+      "confidence": "high",
+      "document_path": "02_Rice/healthy_rice.md",
+      "retrieval_rule": "no_medicine_recommendation",
+      "source_ids": [],
+      "lookup_key": "Rice|Healthy",
+      "documents": {
+        "en": "02_Rice/healthy_rice.md",
+        "ur": "02_Rice/healthy_rice_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    },
+    {
+      "document_id": "AGN-RIC-005",
+      "crop": "Rice",
+      "original_model_label": "Bacterial leaf blight",
+      "canonical_name": "Rice bacterial leaf blight",
+      "category": "bacterial_disease",
+      "mapping_status": "PROVISIONAL",
+      "confidence": "high",
+      "document_path": "02_Rice/bacterial_leaf_blight.md",
+      "retrieval_rule": "no_chemical_advice_until_review",
+      "source_ids": [],
+      "lookup_key": "Rice|Bacterial leaf blight",
+      "documents": {
+        "en": "02_Rice/bacterial_leaf_blight.md",
+        "ur": "02_Rice/bacterial_leaf_blight_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    },
+    {
+      "document_id": "AGN-RIC-006",
+      "crop": "Rice",
+      "original_model_label": "Brown spot",
+      "canonical_name": "Rice brown spot",
+      "category": "fungal_disease",
+      "mapping_status": "PROVISIONAL",
+      "confidence": "high",
+      "document_path": "02_Rice/brown_spot.md",
+      "retrieval_rule": "no_chemical_advice_until_review",
+      "source_ids": [],
+      "lookup_key": "Rice|Brown spot",
+      "documents": {
+        "en": "02_Rice/brown_spot.md",
+        "ur": "02_Rice/brown_spot_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    },
+    {
+      "document_id": "AGN-RIC-007",
+      "crop": "Rice",
+      "original_model_label": "Leaf smut",
+      "canonical_name": "Rice leaf smut",
+      "category": "fungal_disease",
+      "mapping_status": "PROVISIONAL",
+      "confidence": "medium",
+      "document_path": "02_Rice/leaf_smut.md",
+      "retrieval_rule": "no_chemical_advice_until_review",
+      "source_ids": [],
+      "lookup_key": "Rice|Leaf smut",
+      "documents": {
+        "en": "02_Rice/leaf_smut.md",
+        "ur": "02_Rice/leaf_smut_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    },
+    {
+      "document_id": "AGN-COT-008",
+      "crop": "Cotton",
+      "original_model_label": "Healthy Leaf",
+      "canonical_name": "Healthy cotton leaf",
+      "category": "healthy_crop",
+      "mapping_status": "VERIFIED",
+      "confidence": "high",
+      "document_path": "03_Cotton/healthy_cotton.md",
+      "retrieval_rule": "no_medicine_recommendation",
+      "source_ids": [
+        "S011"
+      ],
+      "lookup_key": "Cotton|Healthy Leaf",
+      "documents": {
+        "en": "03_Cotton/healthy_cotton.md",
+        "ur": "03_Cotton/healthy_cotton_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    },
+    {
+      "document_id": "AGN-COT-009",
+      "crop": "Cotton",
+      "original_model_label": "Bacterial Blight of Cotton",
+      "canonical_name": "Cotton bacterial blight",
+      "category": "bacterial_disease",
+      "mapping_status": "PROVISIONAL",
+      "confidence": "high",
+      "document_path": "03_Cotton/bacterial_blight.md",
+      "retrieval_rule": "no_chemical_advice_until_review",
+      "source_ids": [
+        "S011"
+      ],
+      "lookup_key": "Cotton|Bacterial Blight of Cotton",
+      "documents": {
+        "en": "03_Cotton/bacterial_blight.md",
+        "ur": "03_Cotton/bacterial_blight_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    },
+    {
+      "document_id": "AGN-COT-010",
+      "crop": "Cotton",
+      "original_model_label": "Curl Virus",
+      "canonical_name": "UNRESOLVED - probably cotton leaf curl disease (CLCuD); mapping not confirmed",
+      "category": "unknown_or_unresolved",
+      "mapping_status": "REVIEW_REQUIRED",
+      "confidence": "low-medium",
+      "document_path": "03_Cotton/curl_virus_REVIEW_REQUIRED.md",
+      "retrieval_rule": "no_chemical_advice_until_review",
+      "source_ids": [
+        "S011",
+        "S012",
+        "S013"
+      ],
+      "lookup_key": "Cotton|Curl Virus",
+      "documents": {
+        "en": "03_Cotton/curl_virus_REVIEW_REQUIRED.md",
+        "ur": "03_Cotton/curl_virus_REVIEW_REQUIRED_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    },
+    {
+      "document_id": "AGN-COT-011",
+      "crop": "Cotton",
+      "original_model_label": "Herbicide Growth Da...",
+      "canonical_name": "PROVISIONAL candidate: Herbicide Growth Damage (completion of truncated label NOT confirmed)",
+      "category": "herbicide_injury",
+      "mapping_status": "REVIEW_REQUIRED",
+      "confidence": "low-medium",
+      "document_path": "03_Cotton/herbicide_growth_damage_REVIEW_REQUIRED.md",
+      "retrieval_rule": "no_chemical_advice_until_review",
+      "source_ids": [
+        "S011",
+        "S012",
+        "S013"
+      ],
+      "lookup_key": "Cotton|Herbicide Growth Da...",
+      "documents": {
+        "en": "03_Cotton/herbicide_growth_damage_REVIEW_REQUIRED.md",
+        "ur": "03_Cotton/herbicide_growth_damage_REVIEW_REQUIRED_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    },
+    {
+      "document_id": "AGN-COT-012",
+      "crop": "Cotton",
+      "original_model_label": "Leaf Hopper Jassids",
+      "canonical_name": "Cotton jassid (leafhopper) damage",
+      "category": "insect_pest",
+      "mapping_status": "PROVISIONAL",
+      "confidence": "medium-high",
+      "document_path": "03_Cotton/jassid_management.md",
+      "retrieval_rule": "no_chemical_advice_until_review",
+      "source_ids": [
+        "S011",
+        "S012"
+      ],
+      "lookup_key": "Cotton|Leaf Hopper Jassids",
+      "documents": {
+        "en": "03_Cotton/jassid_management.md",
+        "ur": "03_Cotton/jassid_management_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    },
+    {
+      "document_id": "AGN-COT-013",
+      "crop": "Cotton",
+      "original_model_label": "Leaf Redding",
+      "canonical_name": "UNRESOLVED - candidate: cotton leaf reddening (cause undetermined)",
+      "category": "unknown_or_unresolved",
+      "mapping_status": "REVIEW_REQUIRED",
+      "confidence": "low",
+      "document_path": "03_Cotton/leaf_reddening_REVIEW_REQUIRED.md",
+      "retrieval_rule": "no_chemical_advice_until_review",
+      "source_ids": [
+        "S011",
+        "S012",
+        "S013"
+      ],
+      "lookup_key": "Cotton|Leaf Redding",
+      "documents": {
+        "en": "03_Cotton/leaf_reddening_REVIEW_REQUIRED.md",
+        "ur": "03_Cotton/leaf_reddening_REVIEW_REQUIRED_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    },
+    {
+      "document_id": "AGN-COT-014",
+      "crop": "Cotton",
+      "original_model_label": "Leaf Variegation",
+      "canonical_name": "UNRESOLVED - symptom class (leaf variegation); not a single established disease",
+      "category": "unknown_or_unresolved",
+      "mapping_status": "REVIEW_REQUIRED",
+      "confidence": "low",
+      "document_path": "03_Cotton/leaf_variegation_REVIEW_REQUIRED.md",
+      "retrieval_rule": "no_chemical_advice_until_review",
+      "source_ids": [
+        "S011",
+        "S012",
+        "S013"
+      ],
+      "lookup_key": "Cotton|Leaf Variegation",
+      "documents": {
+        "en": "03_Cotton/leaf_variegation_REVIEW_REQUIRED.md",
+        "ur": "03_Cotton/leaf_variegation_REVIEW_REQUIRED_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    },
+    {
+      "document_id": "AGN-TOM-015",
+      "crop": "Tomato",
+      "original_model_label": "Tomato_healthy",
+      "canonical_name": "Healthy tomato",
+      "category": "healthy_crop",
+      "mapping_status": "VERIFIED",
+      "confidence": "high",
+      "document_path": "04_Tomato/healthy_tomato.md",
+      "retrieval_rule": "no_medicine_recommendation",
+      "source_ids": [],
+      "lookup_key": "Tomato|Tomato_healthy",
+      "documents": {
+        "en": "04_Tomato/healthy_tomato.md",
+        "ur": "04_Tomato/healthy_tomato_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    },
+    {
+      "document_id": "AGN-TOM-016",
+      "crop": "Tomato",
+      "original_model_label": "Tomato_Target_Spot",
+      "canonical_name": "Tomato target spot",
+      "category": "fungal_disease",
+      "mapping_status": "PROVISIONAL",
+      "confidence": "medium-high",
+      "document_path": "04_Tomato/target_spot.md",
+      "retrieval_rule": "no_chemical_advice_until_review",
+      "source_ids": [],
+      "lookup_key": "Tomato|Tomato_Target_Spot",
+      "documents": {
+        "en": "04_Tomato/target_spot.md",
+        "ur": "04_Tomato/target_spot_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    },
+    {
+      "document_id": "AGN-TOM-017",
+      "crop": "Tomato",
+      "original_model_label": "Tomato__Tomato_mosaic_virus",
+      "canonical_name": "Tomato mosaic virus (ToMV)",
+      "category": "viral_disease",
+      "mapping_status": "PROVISIONAL",
+      "confidence": "medium-high",
+      "document_path": "04_Tomato/tomato_mosaic_virus.md",
+      "retrieval_rule": "no_chemical_advice_until_review",
+      "source_ids": [],
+      "lookup_key": "Tomato|Tomato__Tomato_mosaic_virus",
+      "documents": {
+        "en": "04_Tomato/tomato_mosaic_virus.md",
+        "ur": "04_Tomato/tomato_mosaic_virus_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    },
+    {
+      "document_id": "AGN-TOM-018",
+      "crop": "Tomato",
+      "original_model_label": "Tomato_Tomato_YellowLeaf_Curl...",
+      "canonical_name": "PROVISIONAL candidate: Tomato yellow leaf curl virus (truncated label not confirmed)",
+      "category": "viral_disease",
+      "mapping_status": "REVIEW_REQUIRED",
+      "confidence": "medium",
+      "document_path": "04_Tomato/tomato_yellow_leaf_curl_virus_REVIEW_REQUIRED.md",
+      "retrieval_rule": "no_chemical_advice_until_review",
+      "source_ids": [],
+      "lookup_key": "Tomato|Tomato_Tomato_YellowLeaf_Curl...",
+      "documents": {
+        "en": "04_Tomato/tomato_yellow_leaf_curl_virus_REVIEW_REQUIRED.md",
+        "ur": "04_Tomato/tomato_yellow_leaf_curl_virus_REVIEW_REQUIRED_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    },
+    {
+      "document_id": "AGN-TOM-019",
+      "crop": "Tomato",
+      "original_model_label": "Tomato_Bacterial_spot",
+      "canonical_name": "Tomato bacterial spot",
+      "category": "bacterial_disease",
+      "mapping_status": "PROVISIONAL",
+      "confidence": "medium-high",
+      "document_path": "04_Tomato/bacterial_spot.md",
+      "retrieval_rule": "no_chemical_advice_until_review",
+      "source_ids": [],
+      "lookup_key": "Tomato|Tomato_Bacterial_spot",
+      "documents": {
+        "en": "04_Tomato/bacterial_spot.md",
+        "ur": "04_Tomato/bacterial_spot_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    },
+    {
+      "document_id": "AGN-TOM-020",
+      "crop": "Tomato",
+      "original_model_label": "Tomato_Early_blight",
+      "canonical_name": "Tomato early blight",
+      "category": "fungal_disease",
+      "mapping_status": "PROVISIONAL",
+      "confidence": "high",
+      "document_path": "04_Tomato/early_blight.md",
+      "retrieval_rule": "no_chemical_advice_until_review",
+      "source_ids": [],
+      "lookup_key": "Tomato|Tomato_Early_blight",
+      "documents": {
+        "en": "04_Tomato/early_blight.md",
+        "ur": "04_Tomato/early_blight_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    },
+    {
+      "document_id": "AGN-TOM-021",
+      "crop": "Tomato",
+      "original_model_label": "Tomato_Late_blight",
+      "canonical_name": "Tomato late blight",
+      "category": "oomycete_disease",
+      "mapping_status": "PROVISIONAL",
+      "confidence": "high",
+      "document_path": "04_Tomato/late_blight.md",
+      "retrieval_rule": "no_chemical_advice_until_review",
+      "source_ids": [],
+      "lookup_key": "Tomato|Tomato_Late_blight",
+      "documents": {
+        "en": "04_Tomato/late_blight.md",
+        "ur": "04_Tomato/late_blight_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    },
+    {
+      "document_id": "AGN-TOM-022",
+      "crop": "Tomato",
+      "original_model_label": "Tomato_Leaf_Mold",
+      "canonical_name": "Tomato leaf mold",
+      "category": "fungal_disease",
+      "mapping_status": "PROVISIONAL",
+      "confidence": "high",
+      "document_path": "04_Tomato/leaf_mold.md",
+      "retrieval_rule": "no_chemical_advice_until_review",
+      "source_ids": [],
+      "lookup_key": "Tomato|Tomato_Leaf_Mold",
+      "documents": {
+        "en": "04_Tomato/leaf_mold.md",
+        "ur": "04_Tomato/leaf_mold_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    },
+    {
+      "document_id": "AGN-TOM-023",
+      "crop": "Tomato",
+      "original_model_label": "Tomato_Septoria_leaf_spot",
+      "canonical_name": "Tomato Septoria leaf spot",
+      "category": "fungal_disease",
+      "mapping_status": "PROVISIONAL",
+      "confidence": "high",
+      "document_path": "04_Tomato/septoria_leaf_spot.md",
+      "retrieval_rule": "no_chemical_advice_until_review",
+      "source_ids": [],
+      "lookup_key": "Tomato|Tomato_Septoria_leaf_spot",
+      "documents": {
+        "en": "04_Tomato/septoria_leaf_spot.md",
+        "ur": "04_Tomato/septoria_leaf_spot_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    },
+    {
+      "document_id": "AGN-TOM-024",
+      "crop": "Tomato",
+      "original_model_label": "Tomato_Spider_mites_Two_spotted_spider_mite",
+      "canonical_name": "Two-spotted spider mite infestation (Tetranychus urticae) on tomato",
+      "category": "mite_infestation",
+      "mapping_status": "PROVISIONAL",
+      "confidence": "high",
+      "document_path": "04_Tomato/two_spotted_spider_mite.md",
+      "retrieval_rule": "no_chemical_advice_until_review",
+      "source_ids": [],
+      "lookup_key": "Tomato|Tomato_Spider_mites_Two_spotted_spider_mite",
+      "documents": {
+        "en": "04_Tomato/two_spotted_spider_mite.md",
+        "ur": "04_Tomato/two_spotted_spider_mite_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    },
+    {
+      "document_id": "AGN-POT-025",
+      "crop": "Potato",
+      "original_model_label": "Potato___healthy",
+      "canonical_name": "Healthy potato",
+      "category": "healthy_crop",
+      "mapping_status": "VERIFIED",
+      "confidence": "high",
+      "document_path": "05_Potato/healthy_potato.md",
+      "retrieval_rule": "no_medicine_recommendation",
+      "source_ids": [],
+      "lookup_key": "Potato|Potato___healthy",
+      "documents": {
+        "en": "05_Potato/healthy_potato.md",
+        "ur": "05_Potato/healthy_potato_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    },
+    {
+      "document_id": "AGN-POT-026",
+      "crop": "Potato",
+      "original_model_label": "Potato___Early_blight",
+      "canonical_name": "Potato early blight",
+      "category": "fungal_disease",
+      "mapping_status": "PROVISIONAL",
+      "confidence": "high",
+      "document_path": "05_Potato/early_blight.md",
+      "retrieval_rule": "no_chemical_advice_until_review",
+      "source_ids": [],
+      "lookup_key": "Potato|Potato___Early_blight",
+      "documents": {
+        "en": "05_Potato/early_blight.md",
+        "ur": "05_Potato/early_blight_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    },
+    {
+      "document_id": "AGN-POT-027",
+      "crop": "Potato",
+      "original_model_label": "Potato___Late_blight",
+      "canonical_name": "Potato late blight",
+      "category": "oomycete_disease",
+      "mapping_status": "PROVISIONAL",
+      "confidence": "high",
+      "document_path": "05_Potato/late_blight.md",
+      "retrieval_rule": "no_chemical_advice_until_review",
+      "source_ids": [],
+      "lookup_key": "Potato|Potato___Late_blight",
+      "documents": {
+        "en": "05_Potato/late_blight.md",
+        "ur": "05_Potato/late_blight_ur.md"
+      },
+      "translation_status": {
+        "en": "original",
+        "ur": "machine_translated_pending_review"
+      }
+    }
+  ],
+  "notes": [
+    {
+      "crop": "Potato",
+      "note": "Original list contained repeated entries for healthy, late blight and early blight; duplicates removed, exact unique labels preserved."
+    },
+    {
+      "crop": "Tomato",
+      "note": "Tomato classes combined from multiple datasets; dataset provenance for each class NOT confirmed. Labels 'Tomato__Tomato_mosaic_virus' (double underscore) and 'Tomato_Tomato_YellowLeaf_Curl...' are preserved as supplied."
+    },
+    {
+      "crop": "Cotton",
+      "note": "Labels match the vocabulary of published cotton datasets [S011, S012, S013]; truncated 'Herbicide Growth Da...' is a candidate 'Herbicide Growth Damage' only."
+    }
+  ]
+}

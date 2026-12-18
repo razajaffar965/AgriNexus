@@ -1,0 +1,27 @@
+---
+document_id: AGN-RIC-029
+crop: Rice
+model_label: "Leaf_scald"
+canonical_disease: "Rice leaf scald"
+category: fungal_disease
+mapping_status: REVIEW_REQUIRED
+country: Pakistan
+region: Punjab
+document_language: English
+language: en
+source_review_status: NO_SOURCE_REVIEWED_ARTICLE
+chemical_advice_status: no_verified_chemical_recommendation
+source_ids: []
+last_verified: 2026-12-18
+---
+
+# Rice leaf scald — knowledge article pending review
+
+## Advisory availability
+The rice model returned the class `Leaf_scald`, but the supplied knowledge base does not contain a source-reviewed article for this class. The label alone is not sufficient to establish a definitive diagnosis or treatment. Do not recommend a pesticide from this placeholder. Ask the farmer to seek field confirmation from a qualified local agricultural extension officer.
+
+## Chemical management
+No chemical recommendation is available. Do not provide pesticide names, rates, intervals, or other treatment instructions from this placeholder.
+
+## Review status
+This is a safety placeholder created to align an actual model output label with the retrieval system. It is not a reviewed disease fact sheet. A plant pathologist and Pakistan-relevant sources must be added before substantive advice is enabled.

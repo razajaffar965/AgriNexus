@@ -1,0 +1,89 @@
+{
+  "version": "2026-12-17",
+  "models": {
+    "wheat": {
+      "crop_id": "wheat",
+      "source_folder": "Wheat",
+      "model_timestamp": "2026-12-17T15:27:20.459Z",
+      "image_size": 224,
+      "labels": [
+        "Healthy",
+        "septoria",
+        "stripe_rust",
+        "Unknown"
+      ],
+      "model_file": "model.json",
+      "metadata_file": "metadata.json"
+    },
+    "rice": {
+      "crop_id": "rice",
+      "source_folder": "Rice",
+      "model_timestamp": "2026-12-17T15:42:54.612Z",
+      "image_size": 224,
+      "labels": [
+        "Bacterial_Leaf_Blight",
+        "Brown_Spot",
+        "Healthy_Rice_Leaf",
+        "Leaf_Blast",
+        "Leaf_scald",
+        "Sheath_Blight",
+        "Unknown"
+      ],
+      "model_file": "model.json",
+      "metadata_file": "metadata.json"
+    },
+    "cotton": {
+      "crop_id": "cotton",
+      "source_folder": "Cotton",
+      "model_timestamp": "2026-12-17T16:02:11.935Z",
+      "image_size": 224,
+      "labels": [
+        "Bacterial_Blight_of_Cotton",
+        "Curl_Virus",
+        "Healthy_Leaf",
+        "Herbicide_Growth_Damage",
+        "Leaf_Hopper_Jassids",
+        "Leaf_Redding",
+        "Leaf_Variegation",
+        "Unknown"
+      ],
+      "model_file": "model.json",
+      "metadata_file": "metadata.json"
+    },
+    "tomato": {
+      "crop_id": "tomato",
+      "source_folder": "Tomato",
+      "model_timestamp": "2026-12-17T15:18:17.166Z",
+      "image_size": 224,
+      "labels": [
+        "Tomato__Target_Spot",
+        "Tomato__Tomato_mosaic_virus",
+        "Tomato_YellowLeaf__Curl_Virus",
+        "Tomato_Bacterial_spot",
+        "Tomato_Early_blight",
+        "Tomato_healthy",
+        "Tomato_Late_blight",
+        "Tomato_Leaf_Mold",
+        "Tomato_Septoria_leaf_spot",
+        "Tomato_Spider_mites_Two_spotted_spider_mite",
+        "Unknown"
+      ],
+      "model_file": "model.json",
+      "metadata_file": "metadata.json"
+    },
+    "potato": {
+      "crop_id": "potato",
+      "source_folder": "Potato",
+      "model_timestamp": "2026-12-17T14:53:00.789Z",
+      "image_size": 224,
+      "labels": [
+        "Potato___Early_blight",
+        "Potato___healthy",
+        "Potato___Late_blight",
+        "Unknown"
+      ],
+      "model_file": "model.json",
+      "metadata_file": "metadata.json"
+    }
+  }
+}

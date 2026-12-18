@@ -1,0 +1,1 @@
+{"tfjsVersion":"1.7.4","tmVersion":"2.4.19","packageVersion":"0.8.4-alpha2","packageName":"@teachablemachine/image","timeStamp":"2026-12-17T16:02:11.935Z","userMetadata":{},"modelName":"tm-my-image-model","labels":["Bacterial_Blight_of_Cotton","Curl_Virus","Healthy_Leaf","Herbicide_Growth_Damage","Leaf_Hopper_Jassids","Leaf_Redding","Leaf_Variegation","Unknown"],"imageSize":224}

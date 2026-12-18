@@ -1,0 +1,185 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-soft-canvas font-sans text-charcoal-800 antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply leading-tight;
+    line-height: 1.2;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-primary-500 ring-offset-2 ring-offset-white;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold transition-all duration-200 active:scale-[0.98];
+  }
+
+  .btn-primary {
+    @apply btn bg-primary-600 text-white shadow-sm hover:bg-primary-700 hover:shadow-md;
+  }
+
+  .btn-secondary {
+    @apply btn border border-primary-200 bg-white text-primary-700 hover:border-primary-300 hover:bg-primary-50;
+  }
+
+  .btn-ghost {
+    @apply btn text-charcoal-600 hover:bg-charcoal-100;
+  }
+
+  .card {
+    @apply rounded-2xl border border-charcoal-100 bg-white shadow-card;
+  }
+
+  .label-text {
+    @apply text-sm font-medium text-charcoal-700;
+  }
+}
+
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+[dir='rtl'] .flip-rtl {
+  transform: scaleX(-1);
+}
+
+/* ---- Dark theme ---- */
+.dark body {
+  @apply bg-charcoal-950 text-charcoal-100;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+.dark .card {
+  @apply border-charcoal-800 bg-charcoal-900;
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.3),
+    0 8px 24px -12px rgba(0, 0, 0, 0.5);
+}
+
+.dark .btn-primary {
+  @apply bg-leaf-500 text-primary-950 hover:bg-leaf-400;
+}
+
+.dark .btn-secondary {
+  @apply border-charcoal-700 bg-charcoal-800 text-leaf-300 hover:border-charcoal-600 hover:bg-charcoal-700;
+}
+
+.dark .btn-ghost {
+  @apply text-charcoal-300 hover:bg-charcoal-800;
+}
+
+.dark .label-text {
+  @apply text-charcoal-300;
+}
+
+.dark input,
+.dark select,
+.dark textarea {
+  @apply border-charcoal-700 bg-charcoal-800 text-charcoal-100;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #8f8f87;
+}
+
+/* Use plain CSS here instead of remapping Tailwind text utilities with @apply.
+   This avoids Tailwind/PostCSS circular @apply resolution. */
+.dark .text-charcoal-900 { color: #f9fafb; }
+.dark .text-charcoal-800 { color: #f9fafb; }
+.dark .text-charcoal-700 { color: #e5e7eb; }
+.dark .text-charcoal-600 { color: #d1d5db; }
+.dark .text-charcoal-500 { color: #9ca3af; }
+.dark .text-charcoal-400 { color: #9ca3af; }
+
+.dark .bg-charcoal-50\/60,
+.dark .bg-charcoal-50 {
+  @apply bg-charcoal-800;
+}
+
+.dark .bg-white\/60,
+.dark .bg-white\/70,
+.dark .bg-white {
+  @apply bg-charcoal-900;
+}
+
+.dark .bg-soft-canvas {
+  background: linear-gradient(180deg, #0e2014 0%, #1c1c1a 100%) !important;
+}
+
+.dark .bg-primary-50 { @apply bg-primary-900/40; }
+.dark .bg-primary-900 { @apply bg-primary-950; }
+.dark .bg-leaf-50 { @apply bg-leaf-900/30; }
+.dark .bg-gold-50 { @apply bg-gold-900/25; }
+.dark .bg-gold-100 { @apply bg-gold-900/40; }
+.dark .bg-red-50 { @apply bg-red-900/25; }
+
+.dark .border-charcoal-100 { @apply border-charcoal-800; }
+.dark .border-charcoal-200 { @apply border-charcoal-700; }
+.dark .border-charcoal-300 { @apply border-charcoal-600; }
+.dark .border-primary-100 { @apply border-primary-900; }
+.dark .border-primary-200 { @apply border-primary-800; }
+.dark .border-primary-400 { @apply border-primary-600; }
+.dark .border-gold-200 { @apply border-gold-800; }
+.dark .border-gold-300 { @apply border-gold-700; }
+.dark .border-red-200 { @apply border-red-800; }
+
+.dark .text-gold-800 { @apply text-gold-300; }
+.dark .text-gold-700 { @apply text-gold-300; }
+.dark .text-gold-600 { @apply text-gold-300; }
+.dark .text-leaf-800 { @apply text-leaf-300; }
+.dark .text-leaf-600 { @apply text-leaf-300; }
+.dark .text-red-700 { @apply text-red-300; }
+.dark .text-red-600 { @apply text-red-300; }
+.dark .text-primary-800 { @apply text-primary-200; }
+.dark .text-primary-700 { @apply text-primary-300; }
+.dark .text-primary-600 { @apply text-primary-300; }
+
+.dark .shadow-card {
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.4),
+    0 8px 24px -12px rgba(0, 0, 0, 0.6);
+}
+
+.dark .shadow-card-hover {
+  box-shadow:
+    0 2px 4px rgba(0, 0, 0, 0.4),
+    0 16px 40px -16px rgba(0, 0, 0, 0.7);
+}
+
+/* Better Urdu text flow and form alignment without forcing every icon to flip. */
+[dir='rtl'] body { font-family: 'Noto Sans Arabic', 'Noto Sans', sans-serif; }
+[dir='rtl'] input, [dir='rtl'] textarea, [dir='rtl'] select { text-align: right; }
+[dir='rtl'] .flip-rtl { transform: scaleX(-1); }
+.dark :focus-visible { --tw-ring-offset-color: #111827; }

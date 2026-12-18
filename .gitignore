@@ -1,0 +1,83 @@
+# ==========================================
+# LOG FILES
+# ==========================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==========================================
+# NODE.JS / FRONTEND
+# ==========================================
+node_modules/
+dist/
+dist-ssr/
+coverage/
+*.local
+
+# ==========================================
+# ENVIRONMENT VARIABLES
+# ==========================================
+.env
+.env.*
+!.env.example
+
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# ==========================================
+# FIREBASE AND OTHER PRIVATE CREDENTIALS
+# ==========================================
+*firebase-admin*.json
+*service-account*.json
+*service_account*.json
+
+secrets/
+.secrets/
+
+*.pem
+*.key
+*.p12
+
+# ==========================================
+# PYTHON / FASTAPI
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+.venv/
+venv/
+env/
+backend/.venv/
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# EDITORS AND IDEs
+# ==========================================
+.vscode/*
+!.vscode/extensions.json
+
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ==========================================
+# TEMPORARY FILES
+# ==========================================
+*.tmp
+*.temp
+*.bak

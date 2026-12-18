@@ -2,6 +2,8 @@ from __future__ import annotations
 
 import json
 import re
+import base64
+
 from contextlib import asynccontextmanager
 from datetime import datetime, timezone
 from pathlib import Path
@@ -29,6 +31,7 @@ class Settings(BaseSettings):
     mongodb_database: str = "agrinexus"
     firebase_project_id: str = "agrinexus-9614b"
     firebase_service_account_file: str = ""
+    firebase_service_account_json_base64: str = ""
     model_config = SettingsConfigDict(env_file=APP_DIR.parent / ".env", extra="ignore")
 
 
@@ -96,24 +99,49 @@ async def lifespan(_: FastAPI):
                     "database-user credentials, and the cluster status."
                 ) from exc
 
-        if settings.firebase_service_account_file.strip():
-            service_file = Path(settings.firebase_service_account_file).expanduser()
-            if not service_file.is_file():
-                raise RuntimeError(
-                    "FIREBASE_SERVICE_ACCOUNT_FILE does not point to an existing Firebase Admin JSON file."
-                )
-            try:
+        # Hosted deployments (for example Vercel) should provide the service-account
+        # JSON as a private environment variable encoded with Base64. Local development
+        # can continue using FIREBASE_SERVICE_ACCOUNT_FILE.
+        service_json_b64 = settings.firebase_service_account_json_base64.strip()
+        service_credential = None
+
+        try:
+            if service_json_b64:
+                try:
+                    decoded_json = base64.b64decode(service_json_b64, validate=True).decode("utf-8")
+                    service_info = json.loads(decoded_json)
+                except (ValueError, UnicodeDecodeError, json.JSONDecodeError) as exc:
+                    raise RuntimeError(
+                        "FIREBASE_SERVICE_ACCOUNT_JSON_BASE64 is not valid Base64-encoded JSON."
+                    ) from exc
+
+                service_project_id = str(service_info.get("project_id", ""))
+                if service_project_id != settings.firebase_project_id:
+                    raise RuntimeError(
+                        "The Firebase service-account project_id does not match FIREBASE_PROJECT_ID."
+                    )
+                service_credential = credentials.Certificate(service_info)
+
+            elif settings.firebase_service_account_file.strip():
+                service_file = Path(settings.firebase_service_account_file).expanduser()
+                if not service_file.is_file():
+                    raise RuntimeError(
+                        "FIREBASE_SERVICE_ACCOUNT_FILE does not point to an existing Firebase Admin JSON file."
+                    )
+                service_credential = credentials.Certificate(str(service_file))
+
+            if service_credential is not None:
                 if not firebase_admin._apps:
                     firebase_admin.initialize_app(
-                        credentials.Certificate(str(service_file)),
+                        service_credential,
                         {"projectId": settings.firebase_project_id},
                     )
                 firebase_ready = True
-            except Exception as exc:
-                raise RuntimeError(
-                    "Firebase Admin initialization failed. Confirm that the service-account JSON "
-                    "belongs to the AgriNexus Firebase project."
-                ) from exc
+        except Exception as exc:
+            raise RuntimeError(
+                "Firebase Admin initialization failed. Check the private service-account configuration "
+                "and confirm it belongs to the AgriNexus Firebase project."
+            ) from exc
 
         yield
     finally:
@@ -150,7 +178,7 @@ async def current_uid(authorization: str | None = Header(default=None)) -> str:
     if not firebase_ready:
         raise HTTPException(
             status_code=503,
-            detail="Firebase Admin is not configured. Set FIREBASE_SERVICE_ACCOUNT_FILE in backend/.env.",
+            detail="Firebase Admin is not configured. Set FIREBASE_SERVICE_ACCOUNT_FILE locally or FIREBASE_SERVICE_ACCOUNT_JSON_BASE64 in the hosting environment.",
         )
     token = authorization.split(" ", 1)[1].strip()
     try:
